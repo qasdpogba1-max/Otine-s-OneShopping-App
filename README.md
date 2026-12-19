@@ -31,3 +31,6 @@ for the current app session only. Payments are not processed.
 
 <img width="892" height="646" alt="Screenshot 2026-12-19 125958" src="https://github.com/user-attachments/assets/d240aeda-92dc-40cc-bd4f-1e4638bb3fdb" />
 
+
+<img width="1195" height="801" alt="Screenshot 2026-12-19 152423" src="https://github.com/user-attachments/assets/1d6b1897-b558-4067-97c3-c714b2363dd2" />
+
